@@ -2,3 +2,7 @@ https://algomaster.io/learn/concurrency-interview/print-zero-even-odd
 https://algomaster.io/learn/concurrency-interview/fizz-buzz-multithreaded
 https://algomaster.io/learn/concurrency-interview/building-h2o
 https://algomaster.io/learn/concurrency-interview/design-concurrent-hashmap
+https://algomaster.io/learn/concurrency-interview/design-thread-safe-blocking-queue
+https://algomaster.io/learn/concurrency-interview/design-concurrent-bloom-filter
+https://codewitharyan.com/tech-blogs/the-dining-philosophers
+https://codewitharyan.com/tech-blogs/web-crawler-multithreaded
